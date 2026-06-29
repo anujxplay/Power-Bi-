@@ -82,17 +82,6 @@ PhonePe-Analysis/
 
 ---
 
-## 📷 Dashboard Preview
-
-> Add your dashboard screenshot here.
-
-Example:
-
-```
-Images/dashboard.png
-```
-
----
 
 ## 🎯 Skills Demonstrated
 
