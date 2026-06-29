@@ -22,7 +22,7 @@ This project focuses on visualizing PhonePe transaction data using Microsoft Pow
 - 📌 Regional Comparison
 
 ---
-# Screenshort :
+## 📌 Dashboard Preview
 <img width="894" height="497" alt="image" src="https://github.com/user-attachments/assets/df957564-cbe6-4fe9-a7d4-9b91415a3ec1" />
 
 
